@@ -2,7 +2,7 @@
 
 This is an **unpublished candidate** for author review, not a published code/data deposit.
 
-1. Confirm all three creators' names, ORCIDs, contribution roles and approval of the final manuscript and repository metadata.
+1. **Creator-team representation:** the corresponding author states that they represent the three creators for repository and software-archive coordination. No separate coauthor outreach is a gate in this project workflow. Keep names, ORCIDs and contribution descriptions accurate; any declarations required by a journal are handled through its own submission procedures.
 2. Check rights and licensing for code, documentation, data and any third-party material. A specific code license is intentionally **not assigned yet**.
 3. Confirm the journal's double-anonymized review requirements have been met before displaying a named creator and a public repository alongside any manuscript.
 4. Verify that the repository's **entire Git history**, all branches, tags, pull-request references, and retained forks do not expose nonpublic research storage IDs, internal absolute paths, or source archives. Deleting files in a new commit does NOT remove them from older commits. Use a clean new repository or an explicitly authorized history-rewrite/migration with independent review before switching to public visibility.

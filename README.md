@@ -4,7 +4,7 @@
 
 **Study:** Characterizing Weak-Label Disagreement in Indonesian Digital Public-Service Application Reviews: Transformer Sensitivity to Supervision-Source Choice.
 
-**Creators:** Idham Khaliq; Uturestantix; Ari Warokka. ORCIDs and affiliations are provided in `CITATION.cff` and `AUTHORS.md`. Final authorship sign-off remains required before a public release.
+**Creators:** Idham Khaliq; Uturestantix; Ari Warokka. ORCIDs and affiliations are provided in `CITATION.cff` and `AUTHORS.md`. The corresponding author is the designated representative for the three creators in repository and software-release coordination.
 
 This source snapshot contains selected original analysis code, frozen experiment configurations, and aggregate results for the full study (primary RQ1/RQ2, exploratory E01/E02, and exploratory C1/C2/C3). Results and computational findings were **not recomputed** for this packaging step. Numerical result tables and 14 selected code files originate from the frozen study-derived reviewer candidate; superficial archival labels are translated for public readability, with original frozen input preserved privately; the omitted historical notebook archives remain available to the authors but are not part of this distribution.
 
@@ -31,4 +31,4 @@ The public IGAR dataset is independently available from Mendeley Data, DOI `10.1
 
 See `docs/REPRODUCIBILITY_IDENTIFIERS.md` for the one intentionally preserved scientific tie-breaking token that contains historical naming. Its literal value must not change or seed-deterministic ordering can change.
 
-**Publication safety:** this is a release-candidate *working tree*, not authorization to make any repository public. A repository which previously contained nonpublic files in older commits must have its Git history separately sanitized or be replaced by a freshly initialized repository before changing visibility. Zenodo automatically archives a GitHub Release, so creating a Release can lead directly to DOI publication. Public release requires final consent, rights review, and completion of the journal's double-anonymized process.
+**Publication safety:** this is a release-candidate *working tree*, not authorization to make any repository public. A repository which previously contained nonpublic files in older commits must have its Git history separately sanitized or be replaced by a freshly initialized repository before changing visibility. Zenodo automatically archives a GitHub Release, so creating a Release can lead directly to DOI publication. Public release requires rights review and appropriate handling of the journal's double-anonymized process. The corresponding author coordinates creator-team release decisions; this statement is not an authorization to publish this repository now.
