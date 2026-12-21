@@ -1,0 +1,41 @@
+{
+  "experiment_id": "information_matched_screening",
+  "pilot_id": "E02",
+  "run_id": "run_20261218T035354Z_21cb7900",
+  "parent_experiment": "run_20261218T030052Z_50b05366",
+  "created_utc": "2026-12-18T03:53:54.678116+00:00",
+  "research_status": "POST_E01_EXPLORATORY",
+  "historical_test_previously_analyzed": true,
+  "n_reviews": 22500,
+  "n_disagreement": 9304,
+  "screening_budget": 2250,
+  "screening_fraction": 0.1,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "primary_metric": "precision_at_10pct",
+  "secondary_metrics": [
+    "average_precision",
+    "recall_at_10pct"
+  ],
+  "tie_break_salt": "IGAR_ESWA06_E01_V1",
+  "tie_breaking": "sha256_row_id_ascending",
+  "probability_tolerance": 1e-05,
+  "methods": {
+    "M01": "mean_paired_jsd_nats",
+    "M07": "mean_pathway_mean_entropy",
+    "M08": "maximum_pathway_mean_entropy",
+    "M09": "mean_pathway_mean_low_confidence",
+    "M10": "maximum_pathway_mean_low_confidence",
+    "M11": "fraction_paired_argmax_disagreement",
+    "M12": "mean_paired_total_variation",
+    "M13": "mean_paired_hellinger"
+  },
+  "argmax_tie_rule": "first_class_index",
+  "training": false,
+  "new_split": false,
+  "human_ground_truth": false,
+  "outcome": "weak_label_disagreement"
+}

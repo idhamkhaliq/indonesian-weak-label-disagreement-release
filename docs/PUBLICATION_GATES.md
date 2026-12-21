@@ -1,0 +1,11 @@
+# Public release gates
+
+This is an **unpublished candidate** for author review, not a published code/data deposit.
+
+1. Confirm all three creators' names, ORCIDs, contribution roles and approval of the final manuscript and repository metadata.
+2. Check rights and licensing for code, documentation, data and any third-party material. A specific code license is intentionally **not assigned yet**.
+3. Confirm the journal's double-anonymized review requirements have been met before displaying a named creator and a public repository alongside any manuscript.
+4. Verify that the repository's **entire Git history**, all branches, tags, pull-request references, and retained forks do not expose nonpublic research storage IDs, internal absolute paths, or source archives. Deleting files in a new commit does NOT remove them from older commits. Use a clean new repository or an explicitly authorized history-rewrite/migration with independent review before switching to public visibility.
+5. Publish a GitHub Release only after the above gates pass. If GitHub–Zenodo automatic archiving is enabled, a Release may immediately create a public Zenodo record and DOI: treat this as a single publication action, not an unpublished synchronization.
+
+The package intentionally omits detailed internal model/split/prediction storage pointers, archival notebooks, and raw review data. These omissions mean that full scientific recomputation is **not guaranteed**. Preserve the original research records separately in author-controlled storage.

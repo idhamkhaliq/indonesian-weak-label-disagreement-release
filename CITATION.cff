@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this research reproducibility package, please cite the associated manuscript or its final published record."
+type: software
+title: "Characterizing Weak-Label Disagreement in Indonesian Digital Public-Service Application Reviews: Transformer Sensitivity to Supervision-Source Choice - Reproducibility Package"
+authors:
+  - family-names: "Khaliq"
+    given-names: "Idham"
+    affiliation: "Master's Program in Informatics, Faculty of Industrial Technology, Universitas Ahmad Dahlan, Yogyakarta 55164, Indonesia"
+    orcid: "https://orcid.org/0009-0004-5214-5583"
+  - name: "Uturestantix"
+    affiliation: "Department of Management, Faculty of Economics and Business, Universitas Cenderawasih, Jayapura 99351, Indonesia"
+    orcid: "https://orcid.org/0000-0001-8321-8731"
+  - family-names: "Warokka"
+    given-names: "Ari"
+    affiliation: "Global Business Department, Busan International College, Tongmyong University, Busan 48520, Republic of Korea"
+    orcid: "https://orcid.org/0000-0003-2332-4780"
+keywords:
+  - weak supervision
+  - weak-label disagreement
+  - sentiment analysis
+  - IndoBERT
+  - reproducibility

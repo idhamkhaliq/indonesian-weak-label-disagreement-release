@@ -1,0 +1,67 @@
+{
+  "stage": "class_structure_robustness",
+  "run_id": "run_20261218T043332Z_87e3ec85",
+  "analysis_type": "exploratory robustness",
+  "source_cohort_sha256": "ba13d30077a39e5aaacd6058c07454e31b0d938ebc949ce09edea7bc5a235912",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "polar_definition": "Both rating and VADER targets are non-neutral",
+  "split_policy": "preserve frozen historical splits",
+  "class_order_three": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "class_order_binary": [
+    "negative",
+    "positive"
+  ],
+  "conditions": {
+    "C0": "Historical three-class full test",
+    "C1": "Historical three-class common polar test",
+    "C2": "Historical conditional polar probabilities",
+    "C3": "New paired binary retraining"
+  },
+  "primary_metric": "precision_at_10pct",
+  "secondary_metrics": [
+    "average_precision",
+    "mean_jsd_disagreement_minus_agreement"
+  ],
+  "supporting_metrics": [
+    "recall_at_10pct",
+    "lift_at_10pct",
+    "disagreement_prevalence"
+  ],
+  "audit_fraction": 0.1,
+  "budget_rounding": "floor",
+  "tie_break_salt": "IGAR_ESWA06_E01_V1",
+  "tie_break_encoding": "UTF-8 salt:row_id",
+  "jsd_log_base": "natural",
+  "seed_aggregation": "mean paired seed JSD",
+  "conditional_probability_rule": "Select negative and positive probabilities and renormalize their sum to one",
+  "conditional_zero_mass_policy": "STOP",
+  "probability_tolerance": 1e-05,
+  "maximum_new_training_runs": 6,
+  "pilot_seed": 42,
+  "training_configuration": {
+    "model": "indobenchmark/indobert-base-p1",
+    "num_labels": 2,
+    "max_length": 128,
+    "batch_size": 16,
+    "gradient_accumulation_steps": 2,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "epochs": 2,
+    "fp16_if_supported": true
+  },
+  "limitations": [
+    "Previously analyzed historical test data",
+    "Weak-label disagreement is not human ground truth",
+    "Matched evaluation does not isolate causal effects of neutral-class removal",
+    "Training population and task formulation change together in C3"
+  ]
+}

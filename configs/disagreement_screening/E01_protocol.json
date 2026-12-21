@@ -1,0 +1,40 @@
+{
+  "experiment_id": "weak_label_disagreement_screening",
+  "pilot_id": "E01",
+  "run_id": "run_20261218T030052Z_50b05366",
+  "created_utc": "2026-12-18T03:22:34.973375+00:00",
+  "research_status": "EXPLORATORY",
+  "historical_test_previously_analyzed": true,
+  "analysis_unit": "review",
+  "outcome": "weak_label_disagreement",
+  "outcome_column": "disagreement",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "expected_splits": {
+    "train": 105000,
+    "validation": 22500,
+    "test": 22500
+  },
+  "audit_fraction": 0.1,
+  "audit_budget": 2250,
+  "primary_metric": "precision_at_10pct",
+  "secondary_metrics": [
+    "average_precision",
+    "recall_at_10pct"
+  ],
+  "jsd_log_base": "natural",
+  "jsd_aggregation": "mean_paired_seed_divergence",
+  "entropy_aggregation": "mean_seed_entropy",
+  "confidence_aggregation": "mean_seed_max_probability",
+  "random_baseline": "analytical_expectation",
+  "random_ap_reference": "prevalence_no_skill_reference",
+  "tie_breaking": "sha256_salted_row_id_ascending",
+  "tie_break_salt": "IGAR_ESWA06_E01_V1",
+  "probability_tolerance": 1e-05,
+  "training": false,
+  "new_split": false,
+  "human_ground_truth": false
+}

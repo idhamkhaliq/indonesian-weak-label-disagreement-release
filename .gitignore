@@ -1,0 +1,26 @@
+# Private evidence, model binaries, local authentication and review drafts
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credentials*
+*.zip
+*.ipynb
+*.parquet
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.log
+__pycache__/
+.ipynb_checkpoints/
+models/
+checkpoints/
+data/raw/
+data/processed/
+private_data/
+private_logs/
+internal/
+reviewer_private/
