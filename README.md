@@ -1,6 +1,6 @@
 # Weak-Label Disagreement in Indonesian Public-Service Application Reviews
 
-**STATUS: UNPUBLISHED RELEASE CANDIDATE — not a Zenodo record or DOI.**
+**PUBLIC GITHUB SOURCE REPOSITORY.** GitHub Release [`v1.0.0`](https://github.com/idhamkhaliq/indonesian-weak-label-disagreement-release/releases/tag/v1.0.0) was published on 22 December 2026 and was marked **pre-release** at the time of verification. The corresponding Zenodo archive and DOI are **not yet verified**. This README on `main` has been corrected *after* the `v1.0.0` tag; the tagged snapshot retains its earlier wording.
 
 **Study:** Characterizing Weak-Label Disagreement in Indonesian Digital Public-Service Application Reviews: Transformer Sensitivity to Supervision-Source Choice.
 
@@ -33,4 +33,4 @@ The public IGAR dataset is independently available from Mendeley Data, DOI `10.1
 
 See `docs/REPRODUCIBILITY_IDENTIFIERS.md` for the one intentionally preserved scientific tie-breaking token that contains historical naming. Its literal value must not change or seed-deterministic ordering can change.
 
-**Publication safety:** this is a release-candidate *working tree*, not authorization to make any repository public. A repository which previously contained nonpublic files in older commits must have its Git history separately sanitized or be replaced by a freshly initialized repository before changing visibility. Zenodo automatically archives a GitHub Release, so creating a Release can lead directly to DOI publication. Public release requires rights review and appropriate handling of the journal's double-anonymized process. The corresponding author coordinates creator-team release decisions; this statement is not an authorization to publish this repository now.
+**Publication and anonymity:** only this independently initialized repository (not the former private repository with sensitive history) is intended as the public source. The source package is author-identifying and **is not an anonymous reviewer submission**. Named GitHub/Zenodo links are intended for confidential disclosure to the Expert Systems with Applications editorial office only. An editor-only notice does not eliminate the risk of author identification from publicly searchable materials. Do not cite or supply a Zenodo DOI until its published record is verified. The verification script checks file integrity, not full experimental reproducibility.
