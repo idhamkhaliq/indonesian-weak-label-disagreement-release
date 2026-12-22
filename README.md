@@ -21,13 +21,18 @@ This source snapshot contains selected original analysis code, frozen experiment
 - `docs/METHODS_AND_LIMITATIONS.md`: detailed limits on scientific interpretation and rerun scope.
 - `SHA256SUMS`: integrity manifest for included files.
 
+## Release notes
+
+- `v1.0.0`: initial public GitHub snapshot.
+- `v1.0.1`: documentation/metadata synchronization for the enabled GitHub–Zenodo archive integration (see `docs/RELEASE_NOTES_v1.0.1.md`). The GitHub release and Zenodo DOI must be checked independently before citation; neither is established by this source-file entry alone.
+
 ## How to inspect
 
 ```bash
 python scripts/verify_package.py
 ```
 
-This integrity check **does not train models or reproduce inference**. The 150,000-record frozen cohort, exact split assignments, original prediction arrays, and trained model weights are not redistributed in this release candidate; fully portable re-execution is NOT established.
+This integrity check **does not train models or reproduce inference**. The 150,000-record frozen cohort, exact split assignments, original prediction arrays, and trained model weights are not redistributed in this public release package; fully portable re-execution is NOT established.
 
 The public IGAR dataset is independently available from Mendeley Data, DOI `10.17632/7zryc6k76z.3`, subject to its applicable reuse conditions. Do not interpret disagreement between weak labels as adjudicated ground-truth errors or independently proven improvement in annotation efficiency.
 
