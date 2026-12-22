@@ -1,6 +1,6 @@
 # Weak-Label Disagreement in Indonesian Public-Service Application Reviews
 
-**PUBLIC GITHUB SOURCE REPOSITORY.** GitHub Release [`v1.0.0`](https://github.com/idhamkhaliq/indonesian-weak-label-disagreement-release/releases/tag/v1.0.0) was published on 22 December 2026 and was marked **pre-release** at the time of verification. The corresponding Zenodo archive and DOI are **not yet verified**. This README on `main` has been corrected *after* the `v1.0.0` tag; the tagged snapshot retains its earlier wording.
+**PUBLIC GITHUB SOURCE REPOSITORY.** GitHub Release [`v1.0.0`](https://github.com/idhamkhaliq/indonesian-weak-label-disagreement-release/releases/tag/v1.0.0) was published on 22 December 2026, initially as a pre-release and subsequently as a standard release. It is not evidence of an archived Zenodo deposit: check the exact version's Zenodo record for a verified DOI before citation. This README on `main` was updated *after* the `v1.0.0` tag; the tagged snapshot retains its earlier wording.
 
 **Study:** Characterizing Weak-Label Disagreement in Indonesian Digital Public-Service Application Reviews: Transformer Sensitivity to Supervision-Source Choice.
 
