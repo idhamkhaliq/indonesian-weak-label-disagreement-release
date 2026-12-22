@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this research reproducibility package, please cite the associated manuscript or its final published record."
 type: software
+license: MIT
 title: "Characterizing Weak-Label Disagreement in Indonesian Digital Public-Service Application Reviews: Transformer Sensitivity to Supervision-Source Choice - Reproducibility Package"
 authors:
   - family-names: "Khaliq"

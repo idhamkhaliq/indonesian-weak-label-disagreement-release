@@ -6,6 +6,8 @@
 
 **Creators:** Idham Khaliq; Uturestantix; Ari Warokka. ORCIDs and affiliations are provided in `CITATION.cff` and `AUTHORS.md`. The corresponding author is the designated representative for the three creators in repository and software-release coordination.
 
+**License:** MIT for original code, documentation, and aggregate results supplied by the authors in this repository (see `LICENSE`). This does not relicense the externally hosted IGAR dataset or any third-party material. The separate Mendeley Data v3 record retains its own CC BY 4.0 terms.
+
 This source snapshot contains selected original analysis code, frozen experiment configurations, and aggregate results for the full study (primary RQ1/RQ2, exploratory E01/E02, and exploratory C1/C2/C3). Results and computational findings were **not recomputed** for this packaging step. Numerical result tables and 14 selected code files originate from the frozen study-derived reviewer candidate; superficial archival labels are translated for public readability, with original frozen input preserved privately; the omitted historical notebook archives remain available to the authors but are not part of this distribution.
 
 ## Contents
